@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <title>VIOLET TECH — Компьютерный сервис</title>
+  <style>
+    :root{--bg:#090711;--panel:#151020;--muted:#aaa0bb;--line:#30243f;--violet:#a76aff;--pink:#d28aff;--white:#f8f4ff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 80% 0%,#29163d 0,transparent 38%),var(--bg);color:var(--white);font:16px/1.65 Inter,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1100px,calc(100% - 36px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#0b0813eF;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .logo{font-weight:900;letter-spacing:1.5px;font-size:21px}.logo span{color:var(--violet)}
+    .links{display:flex;gap:22px;color:#d7cde4}.links a:hover{color:var(--pink)}
+    select,.btn{border:1px solid #5c4277;background:#1b1228;color:white;border-radius:12px;padding:10px 14px;font:inherit}
+    .btn{display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(110deg,#8745e8,#c06aff);border:0;font-weight:700;box-shadow:0 8px 28px #9b50ef35}
+    .hero{min-height:570px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:36px;padding:65px 0}
+    .tag{display:inline-block;border:1px solid #69478c;border-radius:99px;padding:6px 13px;color:#d8b8ff;background:#1b1128;font-size:13px}
+    h1{font-size:clamp(38px,6vw,65px);line-height:1.08;margin:18px 0}.gradient{background:linear-gradient(90deg,#caa0ff,#f0b6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{color:#c1b6ce;max-width:580px;font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+    .secondary{background:#171020;border:1px solid #59416e}
+    .visual{min-height:350px;display:grid;place-items:center;position:relative;overflow:hidden;border:1px solid #4a3562;border-radius:28px;background:radial-gradient(circle at 50% 45%,#67339b 0,#251334 36%,#100b19 72%);box-shadow:0 25px 80px #0008}
+    .screen{width:75%;height:205px;border:8px solid #292333;border-radius:15px;background:linear-gradient(135deg,#24143b,#0b0b18 55%,#4d2477);box-shadow:0 0 35px #b36aff88;position:relative}
+    .screen:before{content:"VIOLET TECH";position:absolute;inset:0;display:grid;place-items:center;font-weight:900;letter-spacing:4px;font-size:clamp(16px,3vw,25px);color:#e9d5ff;text-shadow:0 0 20px #bd7cff}
+    .screen:after{content:"";position:absolute;width:38%;height:15px;background:#342b40;bottom:-38px;left:31%;clip-path:polygon(20% 0,80% 0,100% 100%,0 100%)}
+    .glow{position:absolute;width:180px;height:180px;border-radius:50%;background:#b14cff55;filter:blur(55px)}
+    section{padding:62px 0;border-top:1px solid #251c31}
+    .section-head{text-align:center;margin-bottom:28px}.section-head h2{font-size:clamp(28px,4vw,38px);margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:linear-gradient(145deg,#191222,#100c18);border:1px solid var(--line);border-radius:18px;padding:22px}
+    .icon{font-size:26px}.card h3{margin:8px 0}.card p{color:var(--muted);margin:0}
+    .price{font-size:24px;font-weight:800;color:#d6b2ff;margin-top:14px}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+    .about-box{padding:25px;border:1px solid var(--line);border-radius:18px;background:#151020}
+    .checks{padding:0;list-style:none}.checks li{padding:8px 0;color:#d9cfe5}.checks li:before{content:"✓";color:#c38aff;font-weight:bold;margin-right:10px}
+    .contact{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    footer{padding:25px 0;color:#8e839b;border-top:1px solid var(--line);font-size:14px}
+    @media(max-width:760px){.links{display:none}.hero{grid-template-columns:1fr;padding:48px 0}.visual{min-height:270px}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}.contact{align-items:flex-start}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#">VIOLET <span>TECH</span></a>
+  <div class="links"><a href="#services" data-i="nav_services">Услуги</a><a href="#prices" data-i="nav_prices">Цены</a><a href="#about" data-i="nav_about">О сервисе</a><a href="#contact" data-i="nav_contact">Контакты</a></div>
+  <select id="language" aria-label="Language"><option value="ru">RU</option><option value="uz">UZ</option><option value="en">EN</option></select>
+</nav></div></header>
+<main>
+  <div class="wrap hero">
+    <div><span class="tag" data-i="tag">КОМПЬЮТЕРНЫЙ СЕРВИС</span>
+      <h1><span data-i="hero_line1">Технологии,</span><br><span class="gradient" data-i="hero_line2">которые работают.</span></h1>
+      <p class="lead" data-i="hero_desc">Помощь с компьютерами и ноутбуками: диагностика, настройка системы, установка программ и обслуживание.</p>
+      <div class="actions"><a class="btn" href="#contact" data-i="hero_button">Оставить заявку</a><a class="btn secondary" href="#services" data-i="hero_secondary">Наши услуги</a></div>
+    </div>
+    <div class="visual" aria-label="Violet Tech computer service"><div class="glow"></div><div class="screen"></div></div>
+  </div>
+  <section id="services"><div class="wrap">
+    <div class="section-head"><h2 data-i="services_title">Услуги сервиса</h2><p data-i="services_sub">Всё необходимое для стабильной работы вашего компьютера</p></div>
+    <div class="grid">
+      <article class="card"><div class="icon">🛠️</div><h3 data-i="s1">Диагностика</h3><p data-i="s1d">Проверка компьютера или ноутбука и поиск возможных причин неисправностей.</p></article>
+      <article class="card"><div class="icon">⚙️</div><h3 data-i="s2">Настройка системы</h3><p data-i="s2d">Помощь с настройками Windows, драйверами и обновлениями.</p></article>
+      <article class="card"><div class="icon">🚀</div><h3 data-i="s3">Ускорение работы</h3><p data-i="s3d">Проверка автозагрузки, свободного места и программ, влияющих на работу ПК.</p></article>
+      <article class="card"><div class="icon">💿</div><h3 data-i="s4">Установка программ</h3><p data-i="s4d">Установка и первоначальная настройка нужного программного обеспечения.</p></article>
+      <article class="card"><div class="icon">🧹</div><h3 data-i="s5">Обслуживание</h3><p data-i="s5d">Рекомендации по уходу и профилактическому обслуживанию техники.</p></article>
+      <article class="card"><div class="icon">🎮</div><h3 data-i="s6">Подготовка к играм</h3><p data-i="s6d">Проверка настроек графики и параметров системы для комфортной игры.</p></article>
+    </div>
+  </div></section>
+  <section id="prices"><div class="wrap">
+    <div class="section-head"><h2 data-i="prices_title">Стоимость услуг</h2><p data-i="prices_sub">Итоговая стоимость зависит от задачи и согласуется заранее.</p></div>
+    <div class="grid">
+      <article class="card"><h3 data-i="p1">Базовая диагностика</h3><p data-i="p1d">Первичная проверка устройства</p><div class="price">от 50 000 сум</div></article>
+      <article class="card"><h3 data-i="p2">Настройка Windows</h3><p data-i="p2d">Настройки, обновления и драйверы</p><div class="price">от 80 000 сум</div></article>
+      <article class="card"><h3 data-i="p3">Установка программ</h3><p data-i="p3d">Цена зависит от количества и сложности</p><div class="price">от 30 000 сум</div></article>
+    </div>
+    <p style="color:var(--muted);text-align:center;margin-top:18px" data-i="price_note">Цены демонстрационные — замените их на реальные перед публикацией.</p>
+  </div></section>
+  <section id="about"><div class="wrap about">
+    <div><div class="section-head" style="text-align:left"><h2 data-i="about_title">Почему VIOLET TECH?</h2><p data-i="about_desc">Понятное объяснение работ, предварительное согласование стоимости и внимание к каждой задаче.</p></div></div>
+    <div class="about-box"><ul class="checks"><li data-i="c1">Согласование работ до начала</li><li data-i="c2">Понятное объяснение без сложных терминов</li><li data-i="c3">Индивидуальный подход к каждой задаче</li><li data-i="c4">Связь удобным для клиента способом</li></ul></div>
+  </div></section>
+  <section id="contact"><div class="wrap contact">
+    <div><div class="section-head" style="text-align:left;margin:0"><h2 data-i="contact_title">Мы на связи</h2><p data-i="contact_desc">Нужна помощь с компьютером? Напишите нам — обсудим задачу и подскажем, с чего начать.</p></div></div>
+    <a class="btn" id="telegram" href="https://t.me/your_username" target="_blank" rel="noopener" data-i="contact_button">Написать в Telegram</a>
+  </div><div class="wrap"><p style="color:var(--muted);font-size:13px" data-i="contact_note">Замените ссылку на свой Telegram перед публикацией.</p></div></section>
+</main>
+<footer><div class="wrap"><span data-i="footer">© 2026 VIOLET TECH. Демонстрационный сайт компьютерного сервиса.</span></div></footer>
+<script>
+const translations = {
+ru: {
+nav_services:"Услуги",nav_prices:"Цены",nav_about:"О сервисе",nav_contact:"Контакты",tag:"КОМПЬЮТЕРНЫЙ СЕРВИС",hero_line1:"Технологии,",hero_line2:"которые работают.",hero_desc:"Помощь с компьютерами и ноутбуками: диагностика, настройка системы, установка программ и обслуживание.",hero_button:"Оставить заявку",hero_secondary:"Наши услуги",services_title:"Услуги сервиса",services_sub:"Всё необходимое для стабильной работы вашего компьютера",s1:"Диагностика",s1d:"Проверка компьютера или ноутбука и поиск возможных причин неисправностей.",s2:"Настройка системы",s2d:"Помощь с настройками Windows, драйверами и обновлениями.",s3:"Ускорение работы",s3d:"Проверка автозагрузки, свободного места и программ, влияющих на работу ПК.",s4:"Установка программ",s4d:"Установка и первоначальная настройка нужного программного обеспечения.",s5:"Обслуживание",s5d:"Рекомендации по уходу и профилактическому обслуживанию техники.",s6:"Подготовка к играм",s6d:"Проверка настроек графики и параметров системы для комфортной игры.",prices_title:"Стоимость услуг",prices_sub:"Итоговая стоимость зависит от задачи и согласуется заранее.",p1:"Базовая диагностика",p1d:"Первичная проверка устройства",p2:"Настройка Windows",p2d:"Настройки, обновления и драйверы",p3:"Установка программ",p3d:"Цена зависит от количества и сложности",price_note:"Цены демонстрационные — замените их на реальные перед публикацией.",about_title:"Почему VIOLET TECH?",about_desc:"Понятное объяснение работ, предварительное согласование стоимости и внимание к каждой задаче.",c1:"Согласование работ до начала",c2:"Понятное объяснение без сложных терминов",c3:"Индивидуальный подход к каждой задаче",c4:"Связь удобным для клиента способом",contact_title:"Мы на связи",contact_desc:"Нужна помощь с компьютером? Напишите нам — обсудим задачу и подскажем, с чего начать.",contact_button:"Написать в Telegram",contact_note:"Замените ссылку на свой Telegram перед публикацией.",footer:"© 2026 VIOLET TECH. Демонстрационный сайт компьютерного сервиса."
+},
+uz: {
+nav_services:"Xizmatlar",nav_prices:"Narxlar",nav_about:"Servis haqida",nav_contact:"Aloqa",tag:"KOMPYUTER SERVISI",hero_line1:"Texnologiyalar,",hero_line2:"ishlashi kerak.",hero_desc:"Kompyuter va noutbuklar bo‘yicha yordam: diagnostika, tizim sozlamalari, dasturlarni o‘rnatish va texnik xizmat.",hero_button:"Murojaat qoldirish",hero_secondary:"Xizmatlarimiz",services_title:"Servis xizmatlari",services_sub:"Kompyuteringiz barqaror ishlashi uchun kerakli xizmatlar",s1:"Diagnostika",s1d:"Kompyuter yoki noutbukni tekshirish va nosozlik sabablarini aniqlash.",s2:"Tizim sozlamalari",s2d:"Windows sozlamalari, drayverlar va yangilanishlar bo‘yicha yordam.",s3:"Tezlashtirish",s3d:"Avto-yuklanish, bo‘sh joy va kompyuter ishiga ta’sir qiluvchi dasturlarni tekshirish.",s4:"Dasturlarni o‘rnatish",s4d:"Kerakli dasturlarni o‘rnatish va dastlabki sozlash.",s5:"Texnik xizmat",s5d:"Qurilmaga qarash va profilaktik xizmat bo‘yicha tavsiyalar.",s6:"O‘yinlarga tayyorlash",s6d:"Qulay o‘yin uchun grafik sozlamalari va tizim parametrlarini tekshirish.",prices_title:"Xizmatlar narxi",prices_sub:"Yakuniy narx vazifaga qarab belgilanadi va oldindan kelishiladi.",p1:"Asosiy diagnostika",p1d:"Qurilmani dastlabki tekshirish",p2:"Windows sozlamalari",p2d:"Sozlamalar, yangilanishlar va drayverlar",p3:"Dasturlarni o‘rnatish",p3d:"Narx dasturlar soni va murakkabligiga bog‘liq",price_note:"Narxlar namuna uchun — e’lon qilishdan oldin haqiqiy narxlarga almashtiring.",about_title:"Nega VIOLET TECH?",about_desc:"Ishlarni tushunarli izohlash, narxni oldindan kelishish va har bir vazifaga e’tibor.",c1:"Ish boshlanishidan oldin kelishuv",c2:"Murakkab atamalarsiz tushuntirish",c3:"Har bir vazifaga individual yondashuv",c4:"Mijozga qulay aloqa usuli",contact_title:"Biz bilan bog‘laning",contact_desc:"Kompyuter bo‘yicha yordam kerakmi? Yozing — vazifani muhokama qilamiz.",contact_button:"Telegram orqali yozish",contact_note:"E’lon qilishdan oldin Telegram havolasini o‘zingiznikiga almashtiring.",footer:"© 2026 VIOLET TECH. Kompyuter servisi uchun demo sayt."
+},
+en: {
+nav_services:"Services",nav_prices:"Prices",nav_about:"About",nav_contact:"Contact",tag:"COMPUTER SERVICE",hero_line1:"Technology,",hero_line2:"that just works.",hero_desc:"Help with desktop computers and laptops: diagnostics, system setup, software installation and maintenance.",hero_button:"Request help",hero_secondary:"Our services",services_title:"Our services",services_sub:"Everything needed to keep your computer running smoothly",s1:"Diagnostics",s1d:"Computer or laptop inspection and troubleshooting.",s2:"System setup",s2d:"Help with Windows settings, drivers and updates.",s3:"Performance tune-up",s3d:"Review of startup apps, storage space and software affecting performance.",s4:"Software installation",s4d:"Installation and initial setup of the software you need.",s5:"Maintenance",s5d:"Advice on care and preventive maintenance for your device.",s6:"Gaming setup",s6d:"Review of graphics settings and system options for a smoother gaming experience.",prices_title:"Service pricing",prices_sub:"The final price depends on the task and is agreed in advance.",p1:"Basic diagnostics",p1d:"Initial device check",p2:"Windows setup",p2d:"Settings, updates and drivers",p3:"Software installation",p3d:"Price depends on quantity and complexity",price_note:"Demo prices — replace these with actual prices before publishing.",about_title:"Why VIOLET TECH?",about_desc:"Clear explanations, agreed pricing in advance and attention to every task.",c1:"Work agreed before it begins",c2:"Clear explanations without jargon",c3:"An individual approach to every task",c4:"Contact methods that work for you",contact_title:"Get in touch",contact_desc:"Need help with your computer? Message us and we will discuss your task.",contact_button:"Message on Telegram",contact_note:"Replace the Telegram link with your own before publishing.",footer:"© 2026 VIOLET TECH. Demo website for a computer service."
+}
+};
+function setLanguage(lang){
+  const dict=translations[lang]||translations.ru;
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-i]").forEach(el=>{
+    const key=el.getAttribute("data-i");
+    if(Object.prototype.hasOwnProperty.call(dict,key)) el.textContent=dict[key];
+  });
+}
+document.getElementById("language").addEventListener("change",e=>setLanguage(e.target.value));
+setLanguage("ru");
+</script>
+</body>
+</html>
